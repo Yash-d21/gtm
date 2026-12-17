@@ -1,0 +1,13 @@
+promotional-product-catalog	pages=22	text_chars=1728	bytes=17532736	https://cdnc.heyzine.com/files/uploaded/ae1db4eefb17df77cc5f71b40e7cdab12cafaa9e.pdf
+y-not-drinkware-collection	pages=77	text_chars=332	bytes=11907499	https://cdnc.heyzine.com/files/uploaded/79097e4a0c84a2a73850b886c2ba3685ca519496.pdf
+y-not-women-focused-promotional-items	pages=39	text_chars=24092	bytes=8984803	https://cdnc.heyzine.com/files/uploaded/d68d2daf6a14e846264f54c255c3f418b95a788a.pdf
+y-not-solution-selling-collections	pages=36	text_chars=44373	bytes=3625300	https://cdnc.heyzine.com/files/uploaded/e871e67ab819d104b7bcf83665128bf52ef3bcdd.pdf
+premium-collection-by-y-not	pages=58	text_chars=58720	bytes=8349103	https://cdnc.heyzine.com/files/uploaded/3861e75775b6affc0beb91817977751961e57e75.pdf
+sustainability-selling-guide	pages=26	text_chars=47	bytes=3062303	https://cdnc.heyzine.com/files/uploaded/13fbba7bef8c2ca231d64794e9ba4b233b7cee6b.pdf
+one-stop-solution-fall-edition	pages=271	text_chars=253511	bytes=54026638	https://cdnc.heyzine.com/files/uploaded/2d5c1b37ce7a3911db0c32b2c160697387fb9dfb.pdf
+custom-drinkware	pages=153	text_chars=64703	bytes=17668748	https://cdnc.heyzine.com/files/uploaded/3ac6159e1052a4cc408da005d084793eff9cd06c.pdf
+bags-apparels-collection	pages=71	text_chars=33402	bytes=9409492	https://cdnc.heyzine.com/files/uploaded/7b5ef995742355971eece19452fd1ff42363683d.pdf
+holiday-catalog	pages=187	text_chars=165808	bytes=33415642	https://cdnc.heyzine.com/files/uploaded/fe24a73bd34896ac1b01d47dd0118b2d90c6165c.pdf
+y-not-glassware-collection	pages=34	text_chars=11147	bytes=3718001	https://cdnc.heyzine.com/files/uploaded/21e8aa13a96309175e3fb367935340efc1aa8f49.pdf
+airlines	pages=39	text_chars=9699	bytes=4124008	https://cdnc.heyzine.com/files/uploaded/3cc9e75c200592e96768ef7ee7f209c1260e3610.pdf
+pins-and-badges	pages=18	text_chars=1498	bytes=3585717	https://cdnc.heyzine.com/files/uploaded/854014dae4a66d198e556f304a221d0e2eb6f6f9.pdf

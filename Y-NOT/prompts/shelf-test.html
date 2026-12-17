@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>The Shelf Test — Y-Not, working draft</title>
+<style>
+  @page { size: 11in 8.5in; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 11in;
+    height: 8.5in;
+    background: #fff;
+    color: #1a1a1a;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .page {
+    width: 11in;
+    height: 8.5in;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  header {
+    height: 0.86in;
+    background: #35161b;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 0.48in;
+    flex: none;
+  }
+  header img.logo { height: 0.42in; display: block; }
+  header img.pill { height: 0.40in; display: block; }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0.28in 0.48in 0.16in;
+    min-height: 0;
+  }
+  h1 {
+    margin: 0;
+    font-family: "Arial Black", Arial, sans-serif;
+    font-size: 34px;
+    letter-spacing: -0.4px;
+    line-height: 1;
+    font-weight: 900;
+  }
+  .deck {
+    margin: 8px 0 0;
+    color: #8a8a84;
+    font-size: 13px;
+    line-height: 1.3;
+  }
+  .grid {
+    margin-top: 14px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .card {
+    border: 1.5px solid #c8c8c2;
+    border-radius: 12px;
+    padding: 12px 14px 11px;
+    background: #fff;
+  }
+  .card.wide { margin-top: 12px; }
+  .kicker {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+  .hint {
+    margin: 3px 0 7px;
+    color: #8d8d86;
+    font-size: 11.5px;
+    line-height: 1.3;
+  }
+  .answer {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.38;
+    color: #1c1c1c;
+  }
+  .draft {
+    margin: 0 0 4px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #35161b;
+  }
+  .test {
+    margin: 10px 2px 0;
+    color: #6f6f6a;
+    font-size: 11px;
+    line-height: 1.35;
+  }
+  .test strong { color: #3a3a36; font-weight: 700; }
+  footer {
+    flex: none;
+    margin: 0 0.48in;
+    border-top: 1px solid #d5d5d0;
+    padding: 8px 0 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    color: #9a9a94;
+    font-size: 11px;
+  }
+  footer .who { color: #6a6a64; }
+</style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img class="logo" src="shelf-logo.png" alt="Marketing.zip" />
+      <img class="pill" src="shelf-pill.png" alt="02 / Lore" />
+    </header>
+    <main>
+      <h1>THE SHELF TEST</h1>
+      <p class="deck">Put your brand next to the actual alternatives. Give someone a reason to remember it.</p>
+
+      <div class="grid">
+        <section class="card">
+          <p class="kicker">WHO IS IT FOR?</p>
+          <p class="hint">Be specific about the person and the moment.</p>
+          <p class="answer">An HR or procurement lead at a US company, in the week a holiday, new-hire, anniversary, or event kit has a hard date. This is the person who gets blamed if the box is late or looks cheap.</p>
+        </section>
+        <section class="card">
+          <p class="kicker">WHAT DO THEY WANT?</p>
+          <p class="hint">Include the practical and the emotional need.</p>
+          <p class="answer">Practical: a branded kit, packed and delivered to a home, an office, or a venue on that date, at a fair price. Emotional: one team that answers, so they are not chasing vendors or apologizing for a cheap gift.</p>
+        </section>
+        <section class="card">
+          <p class="kicker">WHAT ELSE WOULD THEY BUY?</p>
+          <p class="hint">Name three real alternatives, including doing nothing.</p>
+          <p class="answer">Do nothing, or send it late. A logo on a catalog blank, the stock item with a candy cane taped on. Or three vendors: a decorator, a kitter, and a freight forwarder.</p>
+        </section>
+        <section class="card">
+          <p class="kicker">WHAT CAN WE PROVE?</p>
+          <p class="hint">Product facts, experience, testimony, a real difference.</p>
+          <p class="answer">Kit bands printed 24 July 2026, about $20 to $150 a kit. Not a rate card. Kitting for 50 or 50,000 addresses. Named quotes from USTA, OCASA, Zix, and Coca-Cola Southwest Beverages. Carnival pins in their own PDF. Still missing: an on-time rate and the certificate PDFs.</p>
+        </section>
+      </div>
+
+      <section class="card wide">
+        <p class="kicker">OUR POSITION IN ONE SENTENCE</p>
+        <p class="hint">For [person] who [need], [brand] is the [category] that [benefit]. Unlike [alternative], we [difference].</p>
+        <p class="draft">Working draft. Not locked.</p>
+        <p class="answer">For an HR or procurement lead who has to land employee kits on a fixed date, Y-Not is the program team that designs, kits, and ships them. Unlike a logo on a catalog blank, or several vendors, one team stays on the order until it arrives.</p>
+      </section>
+
+      <p class="test"><strong>TEST:</strong> Ask someone outside the business why they would choose you. Let them answer before you explain. Already on the record: easy and a fair price (David J. Williams, USTA), reliable and responsive (Viviana Santisteban, OCASA), they text and call (Maria Helena Contreras, Zix). None of them said “design-led.”</p>
+    </main>
+    <footer>
+      <span>@orenmeetsworld</span>
+      <span class="who">Y-Not Design &amp; Manufacturing · working draft · 15 Dec 2026</span>
+    </footer>
+  </div>
+</body>
+</html>
